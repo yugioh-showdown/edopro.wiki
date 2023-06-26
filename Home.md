@@ -14,4 +14,4 @@ TODO: サウンドバックエンドを使用したビルドプロセスを説�
 
 注：ドキュメントは少し古くなっています。申し訳ありませんが、限られた時間しかありません。
 
-引用元: https://github.com/edo9300/edopro/wiki
+> 引用元: https://github.com/edo9300/edopro/wiki
