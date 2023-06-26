@@ -1,6 +1,6 @@
-EDOProは、Yu-Gi-Oh！公式カードゲームの自動化スクリプトエンジンであるYGOProコアを搭載した[YGOProクライアント](https://github.com/Fluorohydride/ygopro)の最新バージョンの1つです。
+EDOProは、Yu-Gi-Oh！公式カードゲームの自動化スクリプトエンジンである[YGOProコア](https://github.com/Fluorohydride/ygopro-core)を搭載した[YGOProクライアント](https://github.com/Fluorohydride/ygopro)の最新バージョンの1つです。
 
-このクライアントとそのコアは最近の変更が多く、このフォークを基にしていない他のシミュレータとは互換性がありません。
+このクライアントとその[コア](https://github.com/edo9300/ygopro-core)は最近の変更が多く、このフォークを基にしていない他のシミュレータとは互換性がありません。
 
 Discordで連絡を取り、一緒に作業し、貢献してください！私たちはすべてのサポートと貢献を歓迎します。
 
